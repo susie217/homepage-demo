@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>曾渝舒的个人主页</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #f8f7fb;
+      color: #34323d;
+      line-height: 1.8;
+    }
+
+    header {
+      background: #55506f;
+      color: white;
+      padding: 64px 24px;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: auto;
+    }
+
+    .label {
+      font-size: 13px;
+      letter-spacing: 3px;
+      opacity: .75;
+    }
+
+    h1 {
+      font-size: clamp(32px, 6vw, 48px);
+      margin: 12px 0;
+    }
+
+    header p {
+      margin: 0;
+      opacity: .85;
+    }
+
+    main {
+      padding: 36px 24px 60px;
+    }
+
+    section {
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      font-size: 23px;
+      color: #55506f;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tags span {
+      background: #ebe8f2;
+      color: #55506f;
+      padding: 5px 16px;
+      border-radius: 24px;
+      font-size: 14px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      padding: 24px;
+      background: white;
+      border: 1px solid #e6e3ed;
+      border-radius: 16px;
+    }
+
+    .card h3 {
+      margin: 8px 0;
+    }
+
+    .card p {
+      margin: 0;
+      color: #696574;
+    }
+
+    .status {
+      font-size: 13px;
+      color: #827499;
+    }
+
+    a {
+      color: #55506f;
+      text-underline-offset: 4px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #827d8c;
+      font-size: 13px;
+      border-top: 1px solid #e6e3ed;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="label">LEARN · EXPLORE · CREATE</div>
+      <h1>你好，我是曾渝舒。</h1>
+      <p>欢迎来到我的个人主页，记录学习、思考与实践。</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>关于我</h2>
+      <p>
+        我是一名经济学院的研究生，对经济、行业研究和数据分析感兴趣。
+        我正在学习如何使用人工智能工具，把想法变成可以实际使用的小作品。
+      </p>
+      <p>
+        这个网站是我的第一个网页，也是之后课程作业的起点。
+        我会在这里持续更新学习记录和项目成果。
+      </p>
+      <div class="tags">
+        <span>经济学院</span>
+        <span>行业研究</span>
+        <span>数据分析</span>
+        <span>人工智能</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>课程作业</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="status">作业 01 · 当前项目</span>
+          <h3>我的第一个网站</h3>
+          <p>创建 GitHub 仓库，编写个人主页，并通过 Vercel 发布到公网。</p>
+        </article>
+
+        <article class="card">
+          <span class="status">后续更新</span>
+          <h3>AI 学习笔记</h3>
+          <p>记录使用大模型的心得，以及实际操作中遇到的问题和解决方法。</p>
+        </article>
+
+        <article class="card">
+          <span class="status">后续更新</span>
+          <h3>更多小作品</h3>
+          <p>从一个小问题出发，尝试用代码和 AI 做出有用的工具。</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>找到我</h2>
+      <p>
+        在
+        <a href="https://github.com/susie217"
+           target="_blank" rel="noopener noreferrer">GitHub</a>
+        查看我的代码与学习记录。
+      </p>
+    </section>
+  </main>
+
+  <footer>© 2026 曾渝舒 · 保持好奇，慢慢积累。</footer>
+</body>
+</html>
